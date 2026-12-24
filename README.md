@@ -1,2 +1,2 @@
 # 🐍 Python Training Lab ദ്ദി ˉ͈̀꒳ˉ͈́ )✧
-My training to get ridiculously good at python
+A collection of Python debugging exercises, problem-solving experiments and lessons learned, to get ridiculously good at python :D
