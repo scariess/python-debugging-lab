@@ -1,5 +1,9 @@
 # 🐉 Even Numbers ⊹ ࣪ ˖
-In this exercise I asked ChatGPT to give me a broken program to fix
+For this exercise, I asked ChatGPT to generate a broken Python program for me to debug.
+
+I documented my thought process, identified bugs, and explained my corrections directly in the comments of the original broken script.
+
+Finding myself more able to read code. <3
 
 ## 🛠️ Objective
 A Python debugging exercise focused on:
