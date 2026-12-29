@@ -14,7 +14,7 @@ A Python debugging exercise focused on:
 - Calculating a sum using an accumulator
 
 ## ꪮৎ Files 🗁
-- [Broken Script](Broken_1.py) - Original script containing bugs
+- [Broken Script](broken_1.py) - Original script containing bugs
 - [Fixed Script](Fixed_1.py) - Corrected version
 
 ## ✎ Concepts Learned
