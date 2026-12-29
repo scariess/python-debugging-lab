@@ -19,8 +19,8 @@ A Python debugging exercise focused on:
 
 ## 🍊 Files 
 
-- [Broken Script](https://github.com/scariess/python-debugging-lab/blob/main/Ex.2_Fruit_counter/Broken_2.py) - Original script containing bugs
-- [Fixed Script](https://github.com/scariess/python-debugging-lab/blob/main/Ex.2_Fruit_counter/Fixed_2.py) - Corrected version
+- [Broken Script](broken_2.py) - Original script containing bugs
+- [Fixed Script](fixed_2.py) - Corrected version
 
 ## 🍋 Concepts Learned
 
