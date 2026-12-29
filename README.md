@@ -7,4 +7,4 @@ Beginner level, nice warm-up :3\
 
 # 🧺⊹ ࣪Ex. 2 - Fruit Counter
 Beginner level pt. 2. Nothing too challenging, but I'm documenting my thought process and how I approach identifying and fixing bugs. Progress is progress (｡· ⩊ ·｡)\
-[Exercise 2](Ex.2_Fruit_Counter)
+[Exercise 2](Ex.2_Fruit_counter)
